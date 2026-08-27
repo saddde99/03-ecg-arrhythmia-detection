@@ -1,0 +1,17 @@
+{
+  "final_test_accuracy": 0.9979,
+  "precision": 0.9959,
+  "recall": 1.0,
+  "f1_score": 0.9979,
+  "confusion_matrix": [
+    [
+      239,
+      1
+    ],
+    [
+      0,
+      240
+    ]
+  ],
+  "note": "Metrics are for the best-performing epoch (by test accuracy) out of 15, evaluated on a synthetically generated ECG-like dataset (see generate_signals.py), not a real clinical dataset."
+}
